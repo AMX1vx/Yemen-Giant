@@ -1,0 +1,6 @@
+{
+  "name": "Yemen Giant Stone Portal",
+  "description": "Premium online portal for Yemen Giant Stone for Minerals and Gemstones Export Co. Ltd., displaying high-end minerals and gemstones to international B2B purchasers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

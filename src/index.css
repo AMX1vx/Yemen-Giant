@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@variant dark (.dark &);
+
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Almarai:wght@300;400;700;800&family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,450;0,600;1,400&display=swap');
+
+@theme {
+  --font-sans: "Inter", "Tajawal", "Almarai", system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-arabic: "Tajawal", "Almarai", sans-serif;
+  
+  --color-brand-blue: #0A192F;
+  --color-brand-blue-light: #172A45;
+  --color-brand-gold: #D4AF37;
+  --color-brand-gold-hover: #C5A028;
+  --color-brand-bronze: #A07844;
+}
+
+html {
+  background-color: #FAF9F6;
+  scroll-behavior: smooth;
+  scroll-snap-type: y proximity;
+  transition: background-color 0.3s ease;
+}
+
+html.dark {
+  background-color: #030611;
+}
+
+/* Presentation Snap Sections */
+.snap-section {
+  scroll-snap-align: start;
+  scroll-margin-top: 5rem; /* Matches Navbar height of 80px (h-20 is 5rem) */
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: transparent;
+  color: #111827;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Base dark class setups */
+html.dark body {
+  background-color: transparent;
+  color: #F3F4F6;
+}
+
+/* RTL-aware spacing or alignments can be managed gracefully using utilities */
+[dir="rtl"] {
+  font-family: var(--font-arabic), var(--font-sans);
+}
+
